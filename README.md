@@ -7,3 +7,7 @@ Design and code (c) 2026 Luis. All rights reserved. Not licensed for use or copy
 ## bracketts-crossing/
 
 Preview concept by Luis for Brackett's Crossing Country Club. Not the official club website. Design and code (c) 2026 Luis. All rights reserved. Club name, photographs, map and videos belong to the club.
+
+## haworth/
+
+Preview concept by Luis for Haworth Country Club. Not the official club website. Design and code (c) 2026 Luis. All rights reserved. Club name, photographs, course notes and videos belong to the club.

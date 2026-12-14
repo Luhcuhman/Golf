@@ -19,3 +19,15 @@ Preview concept by Luis for Sara Bay Country Club. Not the official club website
 ## palmetto-pine/
 
 Preview concept by Luis for Palmetto-Pine Country Club. Not the official club website. Design and code (c) 2026 Luis. All rights reserved. Club name, hole diagrams, photographs and videos belong to the club.
+
+## glen-arven/
+
+Preview concept by Luis for Glen Arven Country Club. Not the official club website. Design and code (c) 2026 Luis. All rights reserved. Club name, crest, photographs and history belong to the club.
+
+## cypress-lake/
+
+Preview concept by Luis for Cypress Lake Golf Club. Not the official club website. Design and code (c) 2026 Luis. All rights reserved. Club name, hole illustrations, photographs, scorecard and films belong to the club.
+
+## teugega/
+
+Preview concept by Luis for Teugega Country Club. Not the official club website. Design and code (c) 2026 Luis. All rights reserved. Club name, course map, photographs, course notes and history belong to the club.

@@ -41,3 +41,8 @@ Design and code (c) 2026 Luis. All rights reserved; not licensed for use or copy
 
 Preview concept for San Joaquin Country Club (Fresno, CA). Not the club's official website.
 Design and code (c) 2026 Luis. All rights reserved; not licensed for use or copying.
+
+## tobys-supper-club/
+
+Preview concept for Toby's Supper Club (Madison, WI). Not the restaurant's official website.
+Design and code (c) 2026 Luis. All rights reserved; not licensed for use or copying.

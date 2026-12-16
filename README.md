@@ -46,3 +46,13 @@ Design and code (c) 2026 Luis. All rights reserved; not licensed for use or copy
 
 Preview concept for Toby's Supper Club (Madison, WI). Not the restaurant's official website.
 Design and code (c) 2026 Luis. All rights reserved; not licensed for use or copying.
+
+## altona-supper-club/
+
+Preview concept for The Altona Supper Club (New Holstein, WI). Not the restaurant's official website.
+Design and code (c) 2026 Luis. All rights reserved; not licensed for use or copying.
+
+## blancks-supper-club/
+
+Preview concept for Blanck's Supper Club (Malone, WI). Not the restaurant's official website.
+Design and code (c) 2026 Luis. All rights reserved; not licensed for use or copying.

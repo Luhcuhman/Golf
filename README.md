@@ -61,3 +61,11 @@ Design and code (c) 2026 Luis. All rights reserved; not licensed for use or copy
 
 Preview concept for Ash's Restaurant (Spread Eagle, WI). Not the restaurant's official website.
 Design and code (c) 2026 Luis. All rights reserved; not licensed for use or copying.
+
+## chelo-barbershop/
+
+Preview concept by Luis for Dominican Barber Shop By Chelo (Lilburn, GA). Not the shop's official website. Design and code (c) 2026 Luis. All rights reserved. Shop name and details belong to the shop.
+
+## el-salvador-bakery/
+
+Preview concept by Luis for El Salvador Bakery (Lilburn, GA). Not the bakery's official website. Design and code (c) 2026 Luis. All rights reserved. Bakery name and details belong to the bakery.

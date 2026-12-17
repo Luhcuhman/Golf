@@ -56,3 +56,8 @@ Design and code (c) 2026 Luis. All rights reserved; not licensed for use or copy
 
 Preview concept for Blanck's Supper Club (Malone, WI). Not the restaurant's official website.
 Design and code (c) 2026 Luis. All rights reserved; not licensed for use or copying.
+
+## ashs-restaurant/
+
+Preview concept for Ash's Restaurant (Spread Eagle, WI). Not the restaurant's official website.
+Design and code (c) 2026 Luis. All rights reserved; not licensed for use or copying.

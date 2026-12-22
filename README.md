@@ -69,3 +69,7 @@ Preview concept by Luis for Dominican Barber Shop By Chelo (Lilburn, GA). Not th
 ## el-salvador-bakery/
 
 Preview concept by Luis for El Salvador Bakery (Lilburn, GA). Not the bakery's official website. Design and code (c) 2026 Luis. All rights reserved. Bakery name and details belong to the bakery.
+
+## the-portcullis/, pullanos/, dreamland-supper-club/, old-europe/
+
+Preview concepts for The Portcullis (Stirling), Pullano's Pizza & Wings (Glendale AZ), Dreamland Supper Club (South Range WI) and Old Europe Restaurant (Washington DC). Not official websites. Design and code (c) 2026 Luis. All rights reserved.

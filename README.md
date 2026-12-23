@@ -73,3 +73,12 @@ Preview concept by Luis for El Salvador Bakery (Lilburn, GA). Not the bakery's o
 ## the-portcullis/, pullanos/, dreamland-supper-club/, old-europe/
 
 Preview concepts for The Portcullis (Stirling), Pullano's Pizza & Wings (Glendale AZ), Dreamland Supper Club (South Range WI) and Old Europe Restaurant (Washington DC). Not official websites. Design and code (c) 2026 Luis. All rights reserved.
+
+## Restaurant previews, 2026-12-23
+
+Design previews only, not official websites. Design and code (c) 2026 Luis, all rights reserved.
+
+- `black-forest-inn/` Black Forest Inn, Minneapolis MN
+- `little-red-hen/` Little Red Hen, Seattle WA
+- `gages-steak-house/` Gages Steak House, Guthrie OK
+- `parkinson-plaza-seafoods/` Parkinson Plaza Seafoods, Brisbane, Australia

@@ -82,3 +82,12 @@ Design previews only, not official websites. Design and code (c) 2026 Luis, all 
 - `little-red-hen/` Little Red Hen, Seattle WA
 - `gages-steak-house/` Gages Steak House, Guthrie OK
 - `parkinson-plaza-seafoods/` Parkinson Plaza Seafoods, Brisbane, Australia
+
+## Restaurant previews, 2026-12-24
+
+Design previews only, not official websites. Design and code (c) 2026 Luis, all rights reserved.
+
+- `miss-mollys-bakery/` Miss Molly's Bakery, Denver CO
+- `sweetpea-baking/` Sweetpea Baking Company, Portland OR
+- `vijays-indian-cuisine/` Vijay's Indian Cuisine, Kitchener, Canada
+- `momocho/` Momocho, Cleveland OH
